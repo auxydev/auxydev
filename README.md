@@ -33,5 +33,5 @@
 | [AuxySecurity](https://github.com/auxydev/AuxySecurity) | Windows güvenlik uygulaması | Python |
 | [Python-Serit-Takibi](https://github.com/auxydev/Python-Serit-Takibi) | Şerit takibi ve nesne tespiti | Python, OpenCV, YOLO |
 | [OCR-Ceviri](https://github.com/auxydev/OCR-Ceviri) | Chromium tabanlı tarayıcılar için ekrandan OCR ile çeviri eklentisi | JavaScript |
-| [Python_PlakaTanima](https://github.com/auxydev/Python_PlakaTanima) | Görüntüden plaka tanıma | Python, OpenCV |
+| [Python_PlakaTanima](https://github.com/auxydev/Python_PlakaTanima) | Otopark için plaka tanıma ve giriş/çıkış kayıt sistemi | Python, YOLOv9 |
 | [VideodanHareletlereGoreGorevYaptirma](https://github.com/auxydev/VideodanHareletlereGoreGorevYaptirma) | Vücut hareketlerine göre komut çalıştırma | Python, MediaPipe |

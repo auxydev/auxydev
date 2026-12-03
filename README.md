@@ -46,10 +46,3 @@
 | [flutter_odev](https://github.com/auxydev/flutter_odev) | Fiş Takip: fişi okut, harcamanı günlük/haftalık/aylık izle | Flutter, ML Kit |
 | [Python-Serit-Takibi](https://github.com/auxydev/Python-Serit-Takibi) | Şerit takibi ve nesne tespiti | Python, OpenCV, YOLO |
 | [VideodanHareletlereGoreGorevYaptirma](https://github.com/auxydev/VideodanHareletlereGoreGorevYaptirma) | Vücut hareketlerine göre komut çalıştırma | Python, MediaPipe |
-
-### İstatistikler
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=auxydev&show_icons=true&theme=github_dark&hide_border=true&locale=tr" alt="GitHub istatistikleri">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=auxydev&layout=compact&theme=github_dark&hide_border=true&locale=tr" alt="En çok kullanılan diller">
-</p>
